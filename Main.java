@@ -5,12 +5,10 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
 
-        // =========================================================
         // 1. Write a program that prints the numbers from 1 to 100 such that:
         //   - If the number is a multiple of 3, print "Fizz" instead of that number.
         //   - If the number is a multiple of 5, print "Buzz" instead of that number.
         //   - If the number is a multiple of both 3 and 5, print "FizzBuzz" instead of that number.
-        // =========================================================
 
         for (int i = 1; i <= 100; i++) {
 
@@ -26,9 +24,7 @@ public class Main {
         }
 
 
-        // =========================================================
         //2. Write a Java program to reverse a string.
-        // =========================================================
 
         sc.nextLine();
 
@@ -44,9 +40,7 @@ public class Main {
         System.out.println();
 
 
-        // =========================================================
         // 3. Write a program to find the factorial value of any number entered through the keyboard.
-        // =========================================================
 
         System.out.println("\nEnter a value to get the factorial:");
         int num = sc.nextInt();
@@ -60,10 +54,8 @@ public class Main {
         System.out.println("Factorial = " + factorial);
 
 
-        // =========================================================
         // 4. Two numbers are entered through the keyboard. Write a program to find the
         //   value of one number raised to the power of another.
-        // =========================================================
 
         System.out.println("\nEnter the number:");
         int number1 = sc.nextInt();
@@ -80,10 +72,8 @@ public class Main {
         System.out.println(number1 + "^" + number2 + " = " + result);
 
 
-        // =========================================================
         // 5. Write a program that reads a set of integers, and then prints the sum of
         //   the even and odd integers.
-        // =========================================================
 
         int list = 1;
         int even = 0;
@@ -111,11 +101,9 @@ public class Main {
         System.out.println("Odd sum: " + odd);
 
 
-        // =========================================================
         // 6. Write a program that prompts the user to input a positive integer.
         //   It should then output a message indicating whether the number is a
         //   prime number.
-        // =========================================================
 
         System.out.println("\nEnter a number to check if it is prime:");
         int positive = sc.nextInt();
@@ -141,10 +129,8 @@ public class Main {
         }
 
 
-        // =========================================================
         // 7. Use a for loop to print headings for four weeks (Weeks 1 - 4).
         //   Then use another for loop to print the days (Days 1 - 7) for each week.
-        // =========================================================
 
         System.out.println("\nWeeks and Days:");
 
@@ -158,9 +144,7 @@ public class Main {
         }
 
 
-        // =========================================================
         // 8. Write a program that checks if the word is a palindrome or not.
-        // =========================================================
 
         sc.nextLine();
 
